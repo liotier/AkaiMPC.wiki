@@ -6,17 +6,7 @@ This database documents USB audio interfaces tested with Akai MPC standalone uni
 
 Initial version extracted from the MPC Forums community thread "[List of Working/Non Working Class Compliant USB Interfaces](https://www.mpc-forums.com/viewtopic.php?f=48&t=211654)" spanning 40 pages with 589 posts.
 
-Later versions by direct contributors.
-
-## Summary Statistics of initial version
-
-- ✅ **80 Working** interfaces (59%)
-- ⚠️ **20 Working with issues** (15%)
-- ❌ **36 Non-working** interfaces (26%)
-
-**Firmware versions documented**: 2.10.0, 2.11, 2.11.3, 2.11.6, 2.11.9, 3.1.1, 3.4
-
-**125 out of 136** interfaces (92%) have firmware version-specific testing data.
+Later versions by direct contributors - this could be you, and don't forget to post your findings in the thread too !
 
 ---
 
@@ -29,7 +19,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Allen and heath zed-i 10;YES;_
 
 **Source(s)**:
 
@@ -47,11 +36,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Antelope Audio zen go;YES;_
-
-**Additional notes**:
-
-- Antelope Audio zen go;YES;
 
 **Source(s)**:
 
@@ -70,7 +54,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Apogee Duet 3;YES;_
 
 **Source(s)**:
 
@@ -86,7 +69,10 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Apogee HypeMic;YES;mono audio input on IN1 only, stereo out on headphone_
+
+**Additional notes**:
+
+Mono audio input on IN1 only, stereo out on headphone_
 
 **Source(s)**:
 
@@ -102,11 +88,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Apogee duet 2;YES;_
-
-**Additional notes**:
-
-- Apogee duet 2;YES;
 
 **Source(s)**:
 
@@ -123,7 +104,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Apogee symphony Mk2 thunderbolt 2 to USB adapter;NO;_
 
 **Source(s)**:
 
@@ -139,11 +119,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Apogee symphony desktop;YES;_
-
-**Additional notes**:
-
-- Apogee symphony desktop;YES;
 
 **Source(s)**:
 
@@ -162,7 +137,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Arturia Audio Fuse;YES;all: USB Audio, USB Hub, MIDI_
 
 **Source(s)**:
 
@@ -178,11 +152,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Arturia Audiofuse Studio;YES;_
-
-**Additional notes**:
-
-- Arturia Audiofuse Studio - working
 
 **Source(s)**:
 
@@ -199,7 +168,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _Arturia Studio;ISSUES;detected, but cracks and pops during playback_
+  - _Detected, but cracks and pops during playback_
 
 **Source(s)**:
 
@@ -210,21 +179,6 @@ Later versions by direct contributors.
 
 ## Audient
 
-### Also did a test with a Yamaha MG10XU
-
-**Overall Status**: ❌ Non-working
-
-**Tested in versions**:
-
-- **v2.11**: ❌ Non-working
-  - _Also did a test with a Yamaha MG10XU: works very well. So far no clicks or pops._
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1860216#p1860216
-
----
-
 ### Audient EVO 8
 
 **Overall Status**: ✅ Working
@@ -232,7 +186,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Audient EVO 8;YES;_
 
 **Source(s)**:
 
@@ -248,7 +201,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Audient ID14 mk1;YES;_
 
 **Source(s)**:
 
@@ -264,11 +216,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Eventide H1600;YES;16 IN/16 OUT USB Audio channels_
-
-**Additional notes**:
-
-- Eventide H1600;YES;16 IN/16 OUT USB Audio channels
+  - _16 IN/16 OUT USB audio channels_
 
 **Source(s)**:
 
@@ -280,12 +228,12 @@ Later versions by direct contributors.
 
 ### M Audio Mtrack Quad.;NO;MIDI
 
-**Overall Status**: ✅ Working
+**Overall Status**: ⚠️ Working with issues
 
 **Tested in versions**:
 
-- **v3.1.1**: ✅ Working
-  - _M Audio Mtrack Quad.;NO;MIDI: yes, Audio: no_
+- **v3.1.1**:⚠️ Working with issues
+  - _MIDI: yes, Audio: no_
 
 **Source(s)**:
 
@@ -301,7 +249,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Rode Videomic NTG;YES;only 48 kHz_
+  - _Only 48 kHz_
 
 **Source(s)**:
 
@@ -319,7 +267,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Behringer ADA8200;YES;_
 
 **Source(s)**:
 
@@ -335,7 +282,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _Behringer Q802USB;ISSUES;48 kHz only, only audio from MPC, no input to MPC_
+  - _48 kHz only, only audio from MPC, no input to MPC_
 
 **Source(s)**:
 
@@ -351,7 +298,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Behringer U-PHORIA UMC202HD;YES;_
 
 **Source(s)**:
 
@@ -367,11 +313,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Behringer U-Phoria UMC1829;YES;_
-
-**Additional notes**:
-
-- Behringer U-Phoria UMC1829 - working
 
 **Source(s)**:
 
@@ -383,11 +324,11 @@ Later versions by direct contributors.
 
 ### Behringer UCA202
 
-**Overall Status**: ❌ Non-working
+**Overall Status**: ✅ Working
 
 **Additional notes**:
 
-- Behringer UCA202 - works perfectly both with Akai MPC and Ubuntu Linux. Not sure who wants to use it though: it is just 2 RCA outputs and 2 RCA inputs, maybe only because of it's optical digital ou...
+- Works perfectly both with Akai MPC and Ubuntu Linux. Not sure who wants to use it though: it is just 2 RCA outputs and 2 RCA inputs, maybe only because of it's optical digital out...
 
 **Source(s)**:
 
@@ -397,13 +338,13 @@ Later versions by direct contributors.
 
 ### Behringer UMC1820
 
-**Overall Status**: ⚠️ Working with issues
+**Overall Status**: ✅ Working
 
 **Tested in versions**:
 
-- **v3.1.1**: ⚠️ Working with issues
-  - _Behringer UMC1820;ISSUES;works with new USB cable_
-  - _Behringer umc1820;YES;with attached ADA800 = 16 IN/16 OUT_
+- **v3.1.1**: ✅ Working
+  - _Works with new USB cable_
+  - _With attached ADA800 = 16 IN/16 OUT_
 
 **Source(s)**:
 
@@ -419,7 +360,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _Behringer UMC404HD;ISSUES;suddenly crashes MPC, loud noise, chance_
+  - _Suddenly crashes MPC, loud noise, chance_
 
 **Source(s)**:
 
@@ -435,11 +376,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Behringer X Air XR18;YES;_
-
-**Additional notes**:
-
-- Behringer X Air XR18;YES;
 
 **Source(s)**:
 
@@ -456,7 +392,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Behringer X32;YES;_
 
 **Source(s)**:
 
@@ -472,7 +407,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Behringer XR18;YES;44.1 kHz only_
+  - _44.1 kHz only_
 
 **Source(s)**:
 
@@ -490,7 +425,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Focusrite 18i8 (3rd gen);YES;_
 
 **Source(s)**:
 
@@ -506,7 +440,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Focusrite Octopre;YES;_
 
 **Source(s)**:
 
@@ -522,8 +455,8 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Focusrite Scarlett 18i20;NO;discussed with AKAI support: some work, some not_
-  - _Focusrite Scarlett 18i20;ISSUES;pops and cracks_
+  - _Discussed with AKAI support: some work, some not_
+  - _Pops and cracks_
 
 **Source(s)**:
 
@@ -539,11 +472,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Focusrite Scarlett 18i20 (2 gen);YES;_
-
-**Additional notes**:
-
-- Focusrite Scarlett 18i20 (2 gen);YES;
 
 **Source(s)**:
 
@@ -560,11 +488,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Focusrite Scarlett 18i20 (2nd gen);YES;"both stand alone and w/ computer_
-
-**Additional notes**:
-
-- Focusrite Scarlett 18i20 (2nd gen);YES;"both stand alone and w/ computer
 
 **Source(s)**:
 
@@ -581,11 +504,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Focusrite Scarlett 2i2;YES;_
-
-**Additional notes**:
-
-- Focusrite Scarlett 2i2;YES;
 
 **Source(s)**:
 
@@ -602,7 +520,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _Focusrite Scarlett 4i4;ISSUES;detected, but cracks and pops during playback_
+  - _Detected, but cracks and pops during playback_
 
 **Source(s)**:
 
@@ -618,7 +536,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _Focusrite Scarlett 8i6 (3rd Gen);ISSUES;crackles and dropouts, even in 44,1 kHz_
+  - _Crackles and dropouts, even in 44,1 kHz_
 
 **Source(s)**:
 
@@ -634,7 +552,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Scarlett 18i20 (3rd Gen);YES;_
 
 **Source(s)**:
 
@@ -650,11 +567,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Scarlett 6i6 (1st gen);YES;_
-
-**Additional notes**:
-
-- Scarlett 6i6 (1st gen);YES;
 
 **Source(s)**:
 
@@ -671,7 +583,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _focusrite scarlett 18i20 (1st.gen);ISSUES;stereo only, signal only on 1-2 in/out, 1-2 data out_
+  - _Stereo only, signal only on 1-2 in/out, 1-2 data out_
 
 **Source(s)**:
 
@@ -689,7 +601,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Lexicon Omega;YES;_
 
 **Source(s)**:
 
@@ -707,7 +618,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Line 6 Helix;NO;_
 
 **Source(s)**:
 
@@ -723,7 +633,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Line6 Helix Stomp XL;NO;not even detected by MPC_
+  - _Not even detected by MPC_
 
 **Source(s)**:
 
@@ -741,7 +651,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _M-Audio AIR 192/14;YES;_
 
 **Source(s)**:
 
@@ -759,8 +668,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _MOTU 828es;ISSUES;pops and cracks_
-  - _MOTU 828ES;YES;_
+  - _Pops and cracks_
 
 **Source(s)**:
 
@@ -776,13 +684,15 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _MOTU M4;ISSUES;crack and pops_
-  - _MOTU M4;YES;no issues, 44,1 kHz works_
+  - _Crack and pops_
+  - _No issues, 44,1 kHz works_
+  - _No issues using the M4 just for audio out via XLR and headphone jack. Have had it running for over an hour, no crackles/dropouts while playing 
 
 **Source(s)**:
 
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+- https://www.mpc-forums.com/viewtopic.php?p=1835684#p1835684
 
 ---
 
@@ -795,7 +705,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Mackie ProFx16v3;YES;_
 
 **Source(s)**:
 
@@ -811,7 +720,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Mackie Profx10v3;YES;Audio is routed through Control room/Headphone_
+  - _Audio is routed through Control room/Headphone_
 
 **Source(s)**:
 
@@ -827,7 +736,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Mackie profx30 V3;NO;_
 
 **Source(s)**:
 
@@ -845,7 +753,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Native Instruments Komplete Audio 2;NO;_
 
 **Additional notes**:
 
@@ -864,9 +771,11 @@ Later versions by direct contributors.
 
 **Overall Status**: ✅ Working
 
-**Additional notes**:
+**Tested in versions**:
 
-- Native Instruments Komplete Audio 6 MK2 Audio Interface - works nicely with MPC One 2.14.0
+- **v2.14**: ✅ Working
+- **v3.4**: ✅ Working
+- **v3.6**: ✅ Working
 
 **Source(s)**:
 
@@ -881,11 +790,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Traktor Audio 2 MK2;NO;_
-
-**Additional notes**:
-
-- Traktor Audio 2 MK2;NO;
 
 **Source(s)**:
 
@@ -904,7 +808,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _NOVATION ULTRANOVA;NO;_
 
 **Source(s)**:
 
@@ -922,7 +825,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _PreSonus AudioBox 22VSL;YES;_
 
 **Source(s)**:
 
@@ -938,7 +840,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _PreSonus Studiolive 16.0.2 USB;YES;_
 
 **Source(s)**:
 
@@ -954,7 +855,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Presonus 1824c;NO;even not in 44,1 kHz_
+  - _Even not in 44,1 kHz_
 
 **Source(s)**:
 
@@ -970,11 +871,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Presonus Audiobox 96;YES;_
-
-**Additional notes**:
-
-- Presonus Audiobox 96;YES;
 
 **Source(s)**:
 
@@ -991,7 +887,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Presonus Studio 1824c;NO;_
 
 **Source(s)**:
 
@@ -1002,13 +897,9 @@ Later versions by direct contributors.
 
 ## RME
 
-### New rme ucx 2
+### New RME UCX 2
 
 **Overall Status**: ✅ Working
-
-**Additional notes**:
-
-- New rme ucx 2 - works perfectly.
 
 **Source(s)**:
 
@@ -1023,8 +914,8 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _RME Babyface Pro;YES;analog inputs and ADAT inputs used_
-  - _RME Babyface PRO;YES;44.1 kHz only_
+  - _Analog inputs and ADAT inputs used_
+  - _44.1 kHz only_
 
 **Source(s)**:
 
@@ -1040,7 +931,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _RME Babyface Pro FS;YES;_
 
 **Source(s)**:
 
@@ -1056,7 +946,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _RME Fireface UFX;ISSUES;pops and cracks_
+  - _Pops and cracks_
 
 **Source(s)**:
 
@@ -1072,7 +962,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _RME UCX 2;YES;_
 
 **Source(s)**:
 
@@ -1088,7 +977,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _RME UFX;ISSUES;pops and cracks_
+  - _Pops and cracks_
 
 **Source(s)**:
 
@@ -1097,18 +986,13 @@ Later versions by direct contributors.
 
 ---
 
-### RME baby face pro
+### RME Babyface Pro
 
 **Overall Status**: ✅ Working
 
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _RME baby face pro;YES;_
-
-**Additional notes**:
-
-- RME baby face pro;YES;
 
 **Source(s)**:
 
@@ -1118,14 +1002,13 @@ Later versions by direct contributors.
 
 ---
 
-### original RME Babyface
+### RME Babyface original
 
 **Overall Status**: ✅ Working
 
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _original RME Babyface;YES;_
 
 **Source(s)**:
 
@@ -1142,7 +1025,7 @@ Later versions by direct contributors.
 
 **Additional notes**:
 
-- RodeCaster Pro - not working, not even recognize.
+- RodeCaster Pro - not working, not even recognized.
 
 **Source(s)**:
 
@@ -1152,14 +1035,13 @@ Later versions by direct contributors.
 
 ## Roland
 
-### ROLAND EDIROL UA-1EX
+### Roland Edirol UA-1EX
 
 **Overall Status**: ✅ Working
 
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _ROLAND EDIROL UA-1EX;YES;_
 
 **Source(s)**:
 
@@ -1205,7 +1087,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Roland Fantom;NO;supports only 48 kHz which MPCs do not support_
+  - _Supports only 48 kHz, which MPCs do not support_
 
 **Source(s)**:
 
@@ -1221,7 +1103,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Roland GT-1000Core;NO;_
 
 **Source(s)**:
 
@@ -1237,7 +1118,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Roland MC-707;NO;_
 
 **Source(s)**:
 
@@ -1254,7 +1134,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Roland SP-555;YES;_
 
 **Source(s)**:
 
@@ -1270,7 +1149,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Roland Studio-Capture;YES;all 16 IN / 10 OUT work_
+  - _All 16 IN / 10 OUT work_
 
 **Source(s)**:
 
@@ -1286,7 +1165,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Roland TR-8S;NO;_
 
 **Source(s)**:
 
@@ -1302,7 +1180,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Roland USB Duo Capture;YES;_
 
 **Source(s)**:
 
@@ -1318,7 +1195,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Roland VG-99 V-Guitar System;YES;_
 
 **Source(s)**:
 
@@ -1327,14 +1203,13 @@ Later versions by direct contributors.
 
 ---
 
-### Roland jx03
+### Roland JX03
 
 **Overall Status**: ❌ Non-working
 
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Roland jx03;NO;_
 
 **Source(s)**:
 
@@ -1352,7 +1227,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Sound Devices 833;YES;stereo only_
+  - _Stereo only_
 
 **Source(s)**:
 
@@ -1368,7 +1243,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Sound Devices USB Pre 2;YES;_
 
 **Source(s)**:
 
@@ -1386,7 +1260,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Soundcraft MTK12;NO;_
 
 **Source(s)**:
 
@@ -1402,7 +1275,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _Soundcraft Notepad-8FX;ISSUES;digital clipping w/o limiter on MPC outs_
+  - _Digital clipping w/o limiter on MPC outs_
 
 **Source(s)**:
 
@@ -1418,7 +1291,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Soundcraft Signature 12 MT;YES;_
 
 **Source(s)**:
 
@@ -1436,7 +1308,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v2.10.0**: ✅ Working
-  - _- Steinberg UR22 Mk II : OK_
 
 **Source(s)**:
 
@@ -1451,7 +1322,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v2.10.0**: ✅ Working
-  - _- Steinberg UR44 : OK, but with metronome click causing overs (MPC One firmware 2.10.0)_
+  - _OK, but with metronome click causing overs_
 
 **Source(s)**:
 
@@ -1466,11 +1337,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Steinberg UR22 Mk II;YES;_
-
-**Additional notes**:
-
-- Steinberg UR22 Mk II;YES;
 
 **Source(s)**:
 
@@ -1487,7 +1353,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _Steinberg UR22C;ISSUES;pops and cracks_
+  - _Pops and cracks_
 
 **Source(s)**:
 
@@ -1503,8 +1369,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _Steinberg UR44;ISSUES;Metronome Click distorted_
-  - _Steinberg UR44;ISSUES;CC MODE = ON, Metronome distorted_
+  - _Metronome click distorted_
 
 **Additional notes**:
 
@@ -1525,11 +1390,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Steinberg UR44C;YES;_
-
-**Additional notes**:
-
-- Steinberg UR44C -working.
 
 **Source(s)**:
 
@@ -1548,7 +1408,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Tascam 16x08;YES;_
 
 **Source(s)**:
 
@@ -1564,8 +1423,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _Tascam Model 12;ISSUES;crack and pops, user claims: has worked before_
-  - _Tascam Model 12;YES;_
+  - _Crack and pops, user claims: has worked before_
 
 **Source(s)**:
 
@@ -1581,7 +1439,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _Tascam Model 24;ISSUES;connects, but clicks and glitches_
+  - _Connects, but clicks and glitches_
 
 **Source(s)**:
 
@@ -1597,7 +1455,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Tascam Series 208i;YES;_
 
 **Source(s)**:
 
@@ -1615,7 +1472,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Teenage Engineering TX-6;NO;"as is 32/48 only_
+  - _As is 32/48 only_
 
 **Source(s)**:
 
@@ -1633,7 +1490,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Alesis io2;YES;supposedly in 48 kHz_
+  - _Supposedly in 48 kHz_
 
 **Source(s)**:
 
@@ -1649,11 +1506,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Axe IO;YES;_
-
-**Additional notes**:
-
-- Axe IO;YES;
 
 **Source(s)**:
 
@@ -1670,7 +1522,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Dreadbox Typhoon;NO;_
 
 **Source(s)**:
 
@@ -1686,11 +1537,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Fender Mustang III v2;NO;_
-
-**Additional notes**:
-
-- Fender Mustang III v2 - not working.
 
 **Source(s)**:
 
@@ -1707,31 +1553,12 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Fender mustang micro;NO;_
-
-**Additional notes**:
-
-- Fender mustang micro - no go
 
 **Source(s)**:
 
 - https://www.mpc-forums.com/viewtopic.php?p=1846899#p1846899
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
-### Found the answer here
-
-**Overall Status**: ❌ Non-working
-
-**Additional notes**:
-
-- Found the answer here: No that doesn't work:
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1861081#p1861081
 
 ---
 
@@ -1742,7 +1569,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _IK Multimedia Irig Pre HD;NO;_
 
 **Source(s)**:
 
@@ -1757,7 +1583,7 @@ Later versions by direct contributors.
 
 **Additional notes**:
 
-- Irig HD 2 - Not working on MPC Live 2, Detected but Gives and Audio Error.
+- Not working on MPC Live 2, Detected but gives and audio error.
 
 **Source(s)**:
 
@@ -1772,7 +1598,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Isla Instruments S2400;NO;_
 
 **Source(s)**:
 
@@ -1788,7 +1613,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Lynx Aurora 16 w/ USB Card;NO;_
 
 **Source(s)**:
 
@@ -1804,26 +1628,12 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Metric Halo;YES;16 IN to MPC_
+  - _16 IN to MPC_
 
 **Source(s)**:
 
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
-### Monotremata wrote: Polycyclic wrote
-
-**Overall Status**: ✅ Working
-
-**Additional notes**:
-
-- Monotremata wrote: Polycyclic wrote: Ok.
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1838998#p1838998
 
 ---
 
@@ -1834,46 +1644,12 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Mr DJ AD-IO;YES;_
-
-**Additional notes**:
-
-- Mr DJ AD-IO;YES;
 
 **Source(s)**:
 
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
 - https://www.mpc-forums.com/viewtopic.php?p=1871335#p1871335
-
----
-
-### Playback
-
-**Overall Status**: ✅ Working
-
-**Tested in versions**:
-
-- **v2.11.3**: ✅ Working
-  - _Playback: ok_
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1854690#p1854690
-
----
-
-### Polycyclic wrote
-
-**Overall Status**: ✅ Working
-
-**Additional notes**:
-
-- Polycyclic wrote: Ok.
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1838002#p1838002
 
 ---
 
@@ -1884,7 +1660,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Prism Titan;NO;AKAI Force (FW 3.1.1)_
+  - _Akai Force
 
 **Source(s)**:
 
@@ -1893,39 +1669,19 @@ Later versions by direct contributors.
 
 ---
 
-### Prismsound lyra1
+### Prismsound Lyra1
 
 **Overall Status**: ✅ Working
 
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Prismsound lyra1;YES;_
-
-**Additional notes**:
-
-- Prismsound lyra1 :working
 
 **Source(s)**:
 
 - https://www.mpc-forums.com/viewtopic.php?p=1839840#p1839840
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
-### Record
-
-**Overall Status**: ✅ Working
-
-**Tested in versions**:
-
-- **v2.11.3**: ✅ Working
-  - _Record: ok_
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1854690#p1854690
 
 ---
 
@@ -1936,7 +1692,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Røde AI-1;NO;_
 
 **Source(s)**:
 
@@ -1952,7 +1707,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Røde Caster Pro;NO;not even detected by MPC_
+  - _Not even detected by MPC_
 
 **Source(s)**:
 
@@ -1968,7 +1723,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Røde Caster Pro 2;NO;48 kHz only_
+  - _48 kHz only_
 
 **Source(s)**:
 
@@ -1984,7 +1739,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Studiologic Numa Compact 2x audio;NO;_
 
 **Source(s)**:
 
@@ -2000,7 +1754,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _TC-Helicon - GO Twin;YES;_
 
 **Source(s)**:
 
@@ -2016,7 +1769,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.4**: ✅ Working
-  - _Universal Audio Volt 4; YES; interface must be powered up before MPC or outputs 3/4 will not work._
+  - _Interface must be powered up before MPC or outputs 3/4 will not work._
 
 **Source(s)**:
 
@@ -2024,36 +1777,21 @@ Later versions by direct contributors.
 
 ---
 
-### fw 2.11.6
+## Yamaha
 
-**Overall Status**: ❌ Non-working
+### Yamaha MG10XU
+
+**Overall Status**: ✅ Working
 
 **Tested in versions**:
 
-- **v2.11.6**: ❌ Non-working
-  - _fw 2.11.6 : OK not tested with previous firmwares_
+- **v2.11**: ✅ Working
+  - _Works very well. So far no clicks or pops._
 
 **Source(s)**:
 
-- https://www.mpc-forums.com/viewtopic.php?p=1855061#p1855061
+- https://www.mpc-forums.com/viewtopic.php?p=1860216#p1860216
 
----
-
-### spfma wrote
-
-**Overall Status**: ⚠️ Working with issues
-
-**Additional notes**:
-
-- spfma wrote: nori wrote: I can confirm that I have no issues using the M4 just for audio out via xlr and headphone jack. Have had it running for over an hour, no crackles/dropouts while playing (on...
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1835684#p1835684
-
----
-
-## Yamaha
 
 ### Yamaha Montage / MODX
 
@@ -2062,7 +1800,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Yamaha Montage / MODX;YES;_
 
 **Source(s)**:
 
@@ -2078,7 +1815,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Yamaha THR-10C;YES;_
 
 **Source(s)**:
 
@@ -2094,11 +1830,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Yamaha THR10 (1st gen);YES;also gives DI gtr signal on 3/4_
-
-**Additional notes**:
-
-- Yamaha THR10 (1st gen);YES;also gives DI gtr signal on 3/4
+  - _Also gives DI guitar signal on 3/4_
 
 **Source(s)**:
 
@@ -2117,7 +1849,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v2.10.0**: ⚠️ Working with issues
-  - _- Zoom H4n : OK, but high latency, something like 300 ms from MIDI note to sound._
+  - _OK, but high latency, something like 300 ms from MIDI note to sound._
 
 **Source(s)**:
 
@@ -2125,14 +1857,13 @@ Later versions by direct contributors.
 
 ---
 
-### ZOOM H5N
+### Zoom H5N
 
 **Overall Status**: ✅ Working
 
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _ZOOM H5N;YES;_
 
 **Source(s)**:
 
@@ -2141,14 +1872,14 @@ Later versions by direct contributors.
 
 ---
 
-### ZOOM H6
+### Zoom H6
 
 **Overall Status**: ✅ Working
 
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _ZOOM H6;YES;44.1 kHz only, Stereo only. multitrack mode = NO_
+  - _44.1 kHz only, Stereo only. Multitrack mode = NO_
 
 **Source(s)**:
 
@@ -2164,8 +1895,8 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ⚠️ Working with issues
-  - _Zoom H4N;ISSUES;crack and pops_
-  - _Zoom H4N;ISSUES;300 ms latency_
+  - _Crack and pops_
+  - _300 ms latency_
 
 **Additional notes**:
 
@@ -2186,11 +1917,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Zoom H4n PRO;YES;_
-
-**Additional notes**:
-
-- Zoom H4n PRO;YES;
 
 **Source(s)**:
 
@@ -2207,7 +1933,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Zoom L12;YES;44.1 kHz only_
+  - _44.1 kHz only_
 
 **Source(s)**:
 
@@ -2223,7 +1949,6 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ❌ Non-working
-  - _Zoom R20;NO;_
 
 **Source(s)**:
 
@@ -2239,7 +1964,7 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _Zoom U44;YES;all: USB Bus Power, Midi IO and SPDIF I/O_
+  - _ USB Bus Power, MIDI I/O and SPDIF I/O_
 
 **Source(s)**:
 
@@ -2250,35 +1975,19 @@ Later versions by direct contributors.
 
 ## iConnectivity
 
-### I tested both iConnect units with Maschine, iPad, and Mac
-
-**Overall Status**: ⚠️ Working with issues
-
-**Additional notes**:
-
-- I tested both iConnect units with Maschine, iPad, and Mac—no issues at all. Have you checked sample rate matches on both sides ?
-- I tested both iConnect units with Maschine, iPad, and Mac—no issues at all.
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1890932#p1890932
-- https://www.mpc-forums.com/viewtopic.php?p=1891033#p1891033
-
----
-
-### iConnectivity iConnect AUDIO2+
+### iConnectivity iConnect Audio2+
 
 **Overall Status**: ✅ Working
 
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _iConnectivity iConnect AUDIO2+;YES;_
 
 **Source(s)**:
 
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+- https://www.mpc-forums.com/viewtopic.php?p=1871335#p1871335
 
 ---
 
@@ -2289,32 +1998,8 @@ Later versions by direct contributors.
 **Tested in versions**:
 
 - **v3.1.1**: ✅ Working
-  - _iConnectivity iConnect Audio 4+;YES;_
 
 **Source(s)**:
 
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
-### iConnectivity iConnectAudio2+
-
-**Overall Status**: ✅ Working
-
-**Tested in versions**:
-
-- **v3.1.1**: ✅ Working
-  - _iConnectivity iConnectAudio2+;YES;44.1 kHz only_
-
-**Additional notes**:
-
-- iConnectivity iConnectAudio2+;YES;44.1 kHz only
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-- https://www.mpc-forums.com/viewtopic.php?p=1871335#p1871335
-
----
