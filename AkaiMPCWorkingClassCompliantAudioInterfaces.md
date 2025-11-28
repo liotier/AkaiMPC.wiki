@@ -310,22 +310,6 @@ Later versions by direct contributors.
 
 ---
 
-### idk973 wrote
-
-**Overall Status**: ✅ Working
-
-**Tested in versions**:
-
-- **v2.11.9**: ✅ Working
-  - _idk973 wrote: ok !_
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1863355#p1863355
-- https://www.mpc-forums.com/viewtopic.php?p=1863426#p1863426
-
----
-
 ## Behringer
 
 ### Behringer ADA8200
