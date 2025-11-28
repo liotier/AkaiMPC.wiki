@@ -1,6 +1,6 @@
 # MPC Audio Interface Compatibility Database
 
-This database documents USB audio interfaces tested with Akai MPC standalone units (MPC X, MPC Live, MPC One, MPC Key)
+This database documents USB audio interfaces tested with Akai MPC standalone units (MPC X, MPC Live, MPC One, MPC Key etc.)
 
 ## Data Source
 
