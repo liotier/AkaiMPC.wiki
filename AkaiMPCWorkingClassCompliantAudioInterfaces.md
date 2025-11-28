@@ -1168,7 +1168,7 @@ Later versions by direct contributors.
 
 ---
 
-### Roland Aira MX-1
+### Roland MX-1
 
 **Overall Status**: ✅ Working
 
@@ -1244,21 +1244,6 @@ Later versions by direct contributors.
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
 
----
-
-### Roland MX-1
-
-**Overall Status**: ❌ Non-working
-
-**Tested in versions**:
-
-- **v3.1.1**: ❌ Non-working
-  - _Roland MX-1;NO;_
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
 
 ---
 
