@@ -1869,7 +1869,7 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 ## Zoom
 
-### - Zoom H4n
+### - Zoom H4N
 
 **Overall Status**: ⚠️ Working with issues
 
@@ -1877,9 +1877,13 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 - **v2.10.0**: ⚠️ Working with issues
   - _OK, but high latency, something like 300 ms from MIDI note to sound._
+  - _Crack and pops_
 
 **Source(s)**:
 
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+- https://www.mpc-forums.com/viewtopic.php?p=1871335#p1871335
 - https://www.mpc-forums.com/viewtopic.php?p=1833207#p1833207
 
 ---
@@ -1915,29 +1919,7 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 ---
 
-### Zoom H4N
-
-**Overall Status**: ⚠️ Working with issues
-
-**Tested in versions**:
-
-- **v3.1.1**: ⚠️ Working with issues
-  - _Crack and pops_
-  - _300 ms latency_
-
-**Additional notes**:
-
-- Zoom H4N;ISSUES;300 ms latency
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-- https://www.mpc-forums.com/viewtopic.php?p=1871335#p1871335
-
----
-
-### Zoom H4n PRO
+### Zoom H4N Pro
 
 **Overall Status**: ✅ Working
 
