@@ -10,6 +10,24 @@ Later versions by direct contributors - **this could be you**, and don't forget 
 
 ---
 
+## Alesis
+
+### Alesis io2
+
+**Overall Status**: ✅ Working
+
+**Tested in versions**:
+
+- **v3.1.1**: ✅ Working
+  - _Supposedly in 48 kHz_
+
+**Source(s)**:
+
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+
+---
+
 ## Allen & Heath
 
 ### Allen and heath zed-i 10
@@ -242,22 +260,6 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 ---
 
-### Rode Videomic NTG
-
-**Overall Status**: ✅ Working
-
-**Tested in versions**:
-
-- **v3.1.1**: ✅ Working
-  - _Only 48 kHz_
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
 ## Behringer
 
 ### Behringer ADA8200
@@ -411,6 +413,57 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 **Source(s)**:
 
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+
+---
+
+## Dreadbox
+
+### Dreadbox Typhoon
+
+**Overall Status**: ❌ Non-working
+
+**Tested in versions**:
+
+- **v3.1.1**: ❌ Non-working
+
+**Source(s)**:
+
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+
+---
+
+## Fender
+
+### Fender Mustang III v2
+
+**Overall Status**: ❌ Non-working
+
+**Tested in versions**:
+
+- **v3.1.1**: ❌ Non-working
+
+**Source(s)**:
+
+- https://www.mpc-forums.com/viewtopic.php?p=1834117#p1834117
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+
+---
+
+### Fender Mustang micro
+
+**Overall Status**: ❌ Non-working
+
+**Tested in versions**:
+
+- **v3.1.1**: ❌ Non-working
+
+**Source(s)**:
+
+- https://www.mpc-forums.com/viewtopic.php?p=1846899#p1846899
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
 
@@ -576,7 +629,7 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 ---
 
-### focusrite scarlett 18i20 (1st.gen)
+### Focusrite Scarlett 18i20 (1st.gen)
 
 **Overall Status**: ⚠️ Working with issues
 
@@ -584,6 +637,86 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 - **v3.1.1**: ⚠️ Working with issues
   - _Stereo only, signal only on 1-2 in/out, 1-2 data out_
+
+**Source(s)**:
+
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+---
+
+## iConnectivity
+
+### iConnectivity iConnect Audio2+
+
+**Overall Status**: ✅ Working
+
+**Tested in versions**:
+
+- **v3.1.1**: ✅ Working
+
+**Source(s)**:
+
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+- https://www.mpc-forums.com/viewtopic.php?p=1871335#p1871335
+
+---
+
+### iConnectivity iConnect Audio 4+
+
+**Overall Status**: ✅ Working
+
+**Tested in versions**:
+
+- **v3.1.1**: ✅ Working
+
+**Source(s)**:
+
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+
+---
+
+## IK Multimedia
+
+### IK Multimedia Irig Pre HD
+
+**Overall Status**: ❌ Non-working
+
+**Tested in versions**:
+
+- **v3.1.1**: ❌ Non-working
+
+**Source(s)**:
+
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+
+---
+
+### IK Multimedia Irig HD 2
+
+**Overall Status**: ❌ Non-working
+
+**Additional notes**:
+
+- Not working on MPC Live 2, Detected but gives and audio error.
+
+**Source(s)**:
+
+- https://www.mpc-forums.com/viewtopic.php?p=1852412#p1852412
+
+---
+
+## Isla Instruments
+
+### Isla Instruments S2400
+
+**Overall Status**: ❌ Non-working
+
+**Tested in versions**:
+
+- **v3.1.1**: ❌ Non-working
 
 **Source(s)**:
 
@@ -801,7 +934,7 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 ## Novation
 
-### NOVATION ULTRANOVA
+### Novation Ultranova
 
 **Overall Status**: ❌ Non-working
 
@@ -1019,17 +1152,65 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 ## Rode
 
-### RodeCaster Pro
+### Røde AI-1
 
 **Overall Status**: ❌ Non-working
 
-**Additional notes**:
+**Tested in versions**:
 
-- RodeCaster Pro - not working, not even recognized.
+- **v3.1.1**: ❌ Non-working
 
 **Source(s)**:
 
-- https://www.mpc-forums.com/viewtopic.php?p=1846760#p1846760
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+
+---
+
+### Røde Caster Pro
+
+**Overall Status**: ❌ Non-working
+
+**Tested in versions**:
+
+- **v3.1.1**: ❌ Non-working
+  - _Not even detected by MPC_
+
+**Source(s)**:
+
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+
+---
+
+### Røde Caster Pro 2
+
+**Overall Status**: ❌ Non-working
+
+**Tested in versions**:
+
+- **v3.1.1**: ❌ Non-working
+  - _48 kHz only_
+
+**Source(s)**:
+
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+---
+
+### Rode Videomic NTG
+
+**Overall Status**: ✅ Working
+
+**Tested in versions**:
+
+- **v3.1.1**: ✅ Working
+  - _Only 48 kHz_
+
+**Source(s)**:
+
+- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
+- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
 
 ---
 
@@ -1483,22 +1664,6 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 ## Unknown
 
-### Alesis io2
-
-**Overall Status**: ✅ Working
-
-**Tested in versions**:
-
-- **v3.1.1**: ✅ Working
-  - _Supposedly in 48 kHz_
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
 ### Axe IO
 
 **Overall Status**: ✅ Working
@@ -1512,97 +1677,6 @@ Mono audio input on IN1 only, stereo out on headphone_
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
 - https://www.mpc-forums.com/viewtopic.php?p=1871335#p1871335
-
----
-
-### Dreadbox Typhoon
-
-**Overall Status**: ❌ Non-working
-
-**Tested in versions**:
-
-- **v3.1.1**: ❌ Non-working
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
-### Fender Mustang III v2
-
-**Overall Status**: ❌ Non-working
-
-**Tested in versions**:
-
-- **v3.1.1**: ❌ Non-working
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1834117#p1834117
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
-### Fender mustang micro
-
-**Overall Status**: ❌ Non-working
-
-**Tested in versions**:
-
-- **v3.1.1**: ❌ Non-working
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1846899#p1846899
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
-### IK Multimedia Irig Pre HD
-
-**Overall Status**: ❌ Non-working
-
-**Tested in versions**:
-
-- **v3.1.1**: ❌ Non-working
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
-### Irig HD 2
-
-**Overall Status**: ❌ Non-working
-
-**Additional notes**:
-
-- Not working on MPC Live 2, Detected but gives and audio error.
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1852412#p1852412
-
----
-
-### Isla Instruments S2400
-
-**Overall Status**: ❌ Non-working
-
-**Tested in versions**:
-
-- **v3.1.1**: ❌ Non-working
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
 
 ---
 
@@ -1680,53 +1754,6 @@ Mono audio input on IN1 only, stereo out on headphone_
 **Source(s)**:
 
 - https://www.mpc-forums.com/viewtopic.php?p=1839840#p1839840
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
-### Røde AI-1
-
-**Overall Status**: ❌ Non-working
-
-**Tested in versions**:
-
-- **v3.1.1**: ❌ Non-working
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
-### Røde Caster Pro
-
-**Overall Status**: ❌ Non-working
-
-**Tested in versions**:
-
-- **v3.1.1**: ❌ Non-working
-  - _Not even detected by MPC_
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-
----
-
-### Røde Caster Pro 2
-
-**Overall Status**: ❌ Non-working
-
-**Tested in versions**:
-
-- **v3.1.1**: ❌ Non-working
-  - _48 kHz only_
-
-**Source(s)**:
-
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
 
@@ -1971,35 +1998,4 @@ Mono audio input on IN1 only, stereo out on headphone_
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
 
----
 
-## iConnectivity
-
-### iConnectivity iConnect Audio2+
-
-**Overall Status**: ✅ Working
-
-**Tested in versions**:
-
-- **v3.1.1**: ✅ Working
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-- https://www.mpc-forums.com/viewtopic.php?p=1871335#p1871335
-
----
-
-### iConnectivity iConnect Audio 4+
-
-**Overall Status**: ✅ Working
-
-**Tested in versions**:
-
-- **v3.1.1**: ✅ Working
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
