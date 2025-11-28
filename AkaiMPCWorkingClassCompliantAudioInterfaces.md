@@ -4,7 +4,7 @@ This database documents USB audio interfaces tested with Akai MPC standalone uni
 
 ## Data Source
 
-Initial version extracted from the MPC Forums community thread "[List of Working/Non Working Class Compliant USB Interfaces](https://www.mpc-forums.com/viewtopic.php?f=48&t=211654)" spanning 40 pages with 589 posts.
+Initial version extracted from the MPC Forums community thread "[List of Working/Non Working Class Compliant USB Interfaces](https://www.mpc-forums.com/viewtopic.php?f=48&t=211654)"
 
 Later versions by direct contributors - this could be you, and don't forget to post your findings in the thread too !
 
