@@ -1482,7 +1482,7 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 ## Steinberg
 
-### - Steinberg UR22 Mk II
+### Steinberg UR22 Mk II
 
 **Overall Status**: ✅ Working
 
@@ -1496,7 +1496,7 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 ---
 
-### - Steinberg UR44
+### Steinberg UR44
 
 **Overall Status**: ✅ Working
 
