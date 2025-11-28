@@ -294,22 +294,6 @@ Later versions by direct contributors.
 
 ---
 
-### Monotremata wrote: idk973 wrote
-
-**Overall Status**: ✅ Working
-
-**Tested in versions**:
-
-- **v2.11.9**: ✅ Working
-  - _Monotremata wrote: idk973 wrote: ok !_
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1863495#p1863495
-- https://www.mpc-forums.com/viewtopic.php?p=1863725#p1863725
-
----
-
 ### Rode Videomic NTG
 
 **Overall Status**: ✅ Working
