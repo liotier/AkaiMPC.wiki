@@ -904,6 +904,8 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 **Overall Status**: ✅ Working
 
+The MPC's audio interface configuration must be set to "32 inputs/outputs" for the MPC to enumerate SPDIF input (5/6) on the Komplete Audio 6 Mk2.
+
 **Tested in versions**:
 
 - **v2.14**: ✅ Working
