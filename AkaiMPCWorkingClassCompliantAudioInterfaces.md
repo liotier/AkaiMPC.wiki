@@ -371,22 +371,6 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 ---
 
-### Behringer X Air XR18
-
-**Overall Status**: ✅ Working
-
-**Tested in versions**:
-
-- **v3.1.1**: ✅ Working
-
-**Source(s)**:
-
-- https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
-- https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
-- https://www.mpc-forums.com/viewtopic.php?p=1871335#p1871335
-
----
-
 ### Behringer X32
 
 **Overall Status**: ✅ Working
@@ -402,7 +386,7 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 ---
 
-### Behringer XR18
+### Behringer X Air XR18
 
 **Overall Status**: ✅ Working
 
@@ -410,11 +394,15 @@ Mono audio input on IN1 only, stereo out on headphone_
 
 - **v3.1.1**: ✅ Working
   - _44.1 kHz only_
+- **V3.9**: ✅ Working
+  - Disabling MPC's output MIDI sync fixes crackling experienced on projects with many tracks.
 
 **Source(s)**:
 
 - https://www.mpc-forums.com/viewtopic.php?p=1847252#p1847252
 - https://www.mpc-forums.com/viewtopic.php?p=1848097#p1848097
+- https://www.mpc-forums.com/viewtopic.php?p=1871335#p1871335
+- https://www.mpc-forums.com/viewtopic.php?p=1906304#p1906304
 
 ---
 
